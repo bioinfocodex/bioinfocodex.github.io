@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Panna Scan">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15936f"/><stop offset=".55" stop-color="#0b5d4b"/><stop offset="1" stop-color="#063a30"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffdd7a"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc24b" stop-opacity=".5"/><stop offset="1" stop-color="#ffc24b" stop-opacity="0"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#129070"/><stop offset="1" stop-color="#07463a"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="230" fill="url(#bg)"/><g transform="translate(0 -5)"><g fill="none" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fff"><path d="M222 330V474Q222 594 342 594H452M452 330V786"/></g><g stroke="#fff"><path transform="translate(46 26)" d="M786 482C768 436 726 414 682 414C626 414 590 446 590 490C590 596 794 540 794 652C794 704 746 738 686 738C636 738 592 714 574 664"/></g></g><rect x="122" y="262" width="780" height="92" rx="46" fill="url(#gold)"/></g>
+</svg>

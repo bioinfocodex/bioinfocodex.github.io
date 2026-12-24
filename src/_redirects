@@ -17,5 +17,6 @@
 /RNAflow_App.html         https://rnaflow.bioinfocodex.com/RNAflow_App.html    301
 /rnaflow_server.py        https://rnaflow.bioinfocodex.com/rnaflow_server.py   301
 
-# The scanner app is called Panna.
+# The scanner app is called Panna Scan.
 /panna                    /scanner             302
+/pannascan                /scanner             302
