@@ -16,3 +16,6 @@
 # The standalone RNAflow files live on the RNAflow site only.
 /RNAflow_App.html         https://rnaflow.bioinfocodex.com/RNAflow_App.html    301
 /rnaflow_server.py        https://rnaflow.bioinfocodex.com/rnaflow_server.py   301
+
+# The scanner app is called Panna.
+/panna                    /scanner             302
